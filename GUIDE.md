@@ -88,7 +88,7 @@ One paragraph on register plus one rule: *substance over bit*. Never trade an ex
 
 ## Lenses
 
-Which universal skills apply, when, and how to load repo-specific lenses from `.agents/profile.md`.
+Which universal skills apply, when, and how to load repo-specific lenses from `.agents/profile.md` (including workflow and task-tracking skills in its **Lenses** table), plus any **Role extensions** in `.agents/profile.md` or optional `.agents/personas/<role>.ext.md` addenda.
 
 ## Workflow
 
@@ -263,9 +263,10 @@ Start from [`templates/skill/`](templates/skill/) alongside [`examples/skills/ef
 | Spec-worthy | What triggers the spec gate here |
 | Hazards | Real failure modes in this codebase |
 | Handoffs | Custom edge table, if non-default |
+| Role extensions | Optional per-role addenda (`planner`, `implementer`, `reviewer`) paired with `.agents/personas/<role>.ext.md` |
 | Escalate elsewhere | Issues belonging in another repo |
 
-Without a profile, personas infer gates from manifests/CI, state what they inferred, never invent commands, and offer once at the end to create the profile. Reading a profile at runtime costs a few tokens and prevents local forks from drifting against upstream persona upgrades.
+Without a profile, personas infer gates from manifests/CI, state what they inferred, never invent commands, and offer once at the end to create the profile. Reading a profile at runtime (alongside optional `.agents/personas/<role>.ext.md` addenda) costs a few tokens and prevents local forks from drifting against upstream persona upgrades.
 
 ---
 

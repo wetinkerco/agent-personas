@@ -116,6 +116,14 @@ Personas read it during research, cite it by `file:line` the same as local code,
 | holt | `needs-spec` | santiago | slug, the missing why |
 | holt | `needs-work` | implementer | slug, ranked blocking findings |
 
+## Role extensions
+
+*Optional repo-specific addenda per persona (`planner`, `implementer`, `reviewer`). Base personas read this section plus `.agents/personas/<role>.ext.md` when present, so you never have to fork the base persona files. Delete if unused.*
+
+- `planner`: `<e.g. include migration rollback SQL in Part 2>`
+- `implementer`: `<e.g. run db:generate after schema edits>`
+- `reviewer`: `<e.g. verify feature flags default off>`
+
 ## Escalate elsewhere
 
 *Findings that are real but belong in another repo's tracker. Name the repo and the mechanism, so a persona files it instead of working around it here.*
